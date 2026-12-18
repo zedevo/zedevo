@@ -27,8 +27,8 @@
   <text x="340" y="63" class="pc">   | </text><text x="366" y="63" class="scr">ziad@archlinux ~ $ neofetch        </text><text x="652" y="63" class="pc"> |</text>
   <text x="340" y="80" class="pc">   | </text><text x="366" y="80" class="scr">OS:     Arch Linux x86_64          </text><text x="652" y="80" class="pc"> |</text>
   <text x="340" y="97" class="pc">   | </text><text x="366" y="97" class="scr">Role:   AI &amp; Big Data Eng. Student </text><text x="652" y="97" class="pc"> |</text>
-  <text x="340" y="114" class="pc">   | </text><text x="366" y="114" class="scr">Model:  Conditional DDPM (253M)    </text><text x="652" y="114" class="pc"> |</text>
-  <text x="340" y="131" class="pc">   | </text><text x="366" y="131" class="scr">Status: training on T4...          </text><text x="652" y="131" class="pc"> |</text>
+  <text x="340" y="114" class="pc">   | </text><text x="366" y="114" class="scr">Hobbies: Gaming, Music, Theater    </text><text x="652" y="114" class="pc"> |</text>
+  <text x="340" y="131" class="pc">   | </text><text x="366" y="131" class="scr">Shell:   zsh · i use arch btw      </text><text x="652" y="131" class="pc"> |</text>
   <text x="340" y="148" class="pc">   | </text><text x="366" y="148" class="scr">$ _                                </text><text x="652" y="148" class="pc"> |</text>
   <text x="340" y="165" class="pc">   '-------------------------------------'</text>
   <text x="340" y="182" class="pc">              |                 |</text>
