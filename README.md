@@ -1,19 +1,6 @@
 <div align="center">
 
-```text
-           .--._.--.
-          ( O     O )
-          /   . .   \
-         .`._______.'.
-        /(           )\
-      _/  \  \   /  /  \_
-   .~   `  \  \ /  /  '   ~.
-  {    -.   \  V  /   .-    }
-_ _`.    \  |  |  |  /    .'_ _
->_       _} |  |  | {_       _<
- /. - ~ ,_-'  .^.  `-_, ~ - .\
-         '-'|/   \|`-`
-```
+<img src="./assets/frog_terminal.svg" alt="Green Frog & Arch Terminal" width="760" />
 
 ### `ziad@archlinux ~ $ whoami`
 
@@ -23,24 +10,18 @@ _ _`.    \  |  |  |  /    .'_ _
 
 ---
 
-```yaml
-ziad@archlinux:
-  os:       Arch Linux x86_64
-  focus:    Generative AI, Computer Vision, Distributed Data Systems
-  current:  EcoRestore Gen — Conditional DDPMs for Sentinel-2 Cloud Removal
-  stack:    Python, PyTorch, Apache Spark, Docker, Linux
-```
-
----
-
 ### Stack
 
-![Python](https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-111111?style=flat-square&logo=pytorch&logoColor=EE4C2C)
-![Apache Spark](https://img.shields.io/badge/Apache%20Spark-111111?style=flat-square&logo=apachespark&logoColor=E25A1C)
-![Arch Linux](https://img.shields.io/badge/Arch%20Linux-111111?style=flat-square&logo=archlinux&logoColor=1793D1)
-![Docker](https://img.shields.io/badge/Docker-111111?style=flat-square&logo=docker&logoColor=2496ED)
-![Git](https://img.shields.io/badge/Git-111111?style=flat-square&logo=git&logoColor=F05032)
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-0d1117?style=flat-square&logo=pytorch&logoColor=EE4C2C)
+![Apache Spark](https://img.shields.io/badge/Apache%20Spark-0d1117?style=flat-square&logo=apachespark&logoColor=E25A1C)
+![Arch Linux](https://img.shields.io/badge/Arch%20Linux-0d1117?style=flat-square&logo=archlinux&logoColor=1793D1)
+![Docker](https://img.shields.io/badge/Docker-0d1117?style=flat-square&logo=docker&logoColor=2496ED)
+![Git](https://img.shields.io/badge/Git-0d1117?style=flat-square&logo=git&logoColor=F05032)
+
+</div>
 
 ---
 
