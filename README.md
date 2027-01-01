@@ -1,8 +1,8 @@
-<a href="https://zedevo.github.io"><img src="./assets/banner.svg" alt="Ziad Zarhoun, AI and data engineering student in Marrakech. A red-eyed tree frog catches a fly." width="100%"></a>
+<a href="https://zedevo.github.io/?v=2"><img src="./assets/banner.svg" alt="Ziad Zarhoun, AI and data engineering student in Marrakech. A red-eyed tree frog catches a fly." width="100%"></a>
 
 I build NLP pipelines, train vision models, and write the software that ships them. I'm looking for a 4 to 6 month final-year internship starting January/February 2027.
 
-**[Portfolio](https://zedevo.github.io)** · **[LinkedIn](https://www.linkedin.com/in/ziad-zarhoun)** · **[Email](mailto:zarhoun.ziad@gmail.com)**
+**[Portfolio](https://zedevo.github.io/?v=2)** · **[LinkedIn](https://www.linkedin.com/in/ziad-zarhoun)** · **[Email](mailto:zarhoun.ziad@gmail.com)**
 
 ### In the pond
 
